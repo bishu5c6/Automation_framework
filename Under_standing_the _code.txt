@@ -1,0 +1,21 @@
+1) In page_object_model first we write code for account creation and home page.
+
+2) In testcases we are writing code for  conftest.py file w
+
+we installed an package called webdriver manager which will installed all the required packages.
+
+
+utility file here in these code we write some code that can be used in through_out the project.
+
+3) In utility file creating a randomstring module which helps in creating random file where ever we are using the
+registering through the website.
+
+4) Config.ini file after creating the data we have to intreact with utility file and utility file will interact with tescase fiel.
+
+Any methode that we can create using static method
+we dont need to create object for those classes 
+we can call them directly by calling class method
+
+freelancing
+consulting
+coaching

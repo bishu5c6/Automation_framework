@@ -1,0 +1,56 @@
+04/01/2026 03:22:49 PM: INFO: patching driver executable C:\Users\temp\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+04/01/2026 03:22:53 PM: INFO: *******test_account_registration_started************
+04/01/2026 03:22:55 PM: INFO: Launching Application
+04/01/2026 03:22:55 PM: INFO: clicking Application
+04/01/2026 03:22:55 PM: INFO: Entering_mandatory_detaails_application Application
+04/01/2026 03:22:57 PM: INFO: Account Registration is passed
+04/01/2026 03:22:57 PM: INFO: *******test_account_registration_ended************
+04/01/2026 03:56:40 PM: INFO: *******test_account_registration_started************
+04/01/2026 03:56:42 PM: INFO: Launching Application
+04/01/2026 03:56:42 PM: INFO: clicking Application
+04/01/2026 03:56:42 PM: INFO: Entering_mandatory_detaails_application Application
+04/01/2026 03:56:44 PM: INFO: Account Registration is passed
+04/01/2026 03:56:44 PM: INFO: *******test_account_registration_ended************
+04/01/2026 03:57:26 PM: INFO: *******test_account_registration_started************
+04/01/2026 03:57:27 PM: INFO: Launching Application
+04/01/2026 03:57:27 PM: INFO: clicking Application
+04/01/2026 03:57:29 PM: INFO: Entering_mandatory_detaails_application Application
+04/01/2026 03:57:30 PM: INFO: Account Registration is passed
+04/01/2026 03:57:32 PM: INFO: *******test_account_registration_ended************
+04/01/2026 03:57:50 PM: INFO: *******test_account_registration_started************
+04/01/2026 03:57:52 PM: INFO: Launching Application
+04/01/2026 03:57:52 PM: INFO: clicking Application
+04/01/2026 03:57:53 PM: INFO: Entering_mandatory_detaails_application Application
+04/01/2026 03:57:55 PM: INFO: Account Registration is passed
+04/01/2026 03:57:55 PM: INFO: *******test_account_registration_ended************
+04/02/2026 10:53:20 AM: INFO: *******test_account_registration_started************
+04/02/2026 10:53:23 AM: INFO: Launching Application
+04/02/2026 10:53:23 AM: INFO: clicking Application
+04/02/2026 10:53:24 AM: INFO: Entering_mandatory_detaails_application Application
+04/02/2026 10:53:26 AM: INFO: Account Registration is passed
+04/02/2026 10:53:26 AM: INFO: *******test_account_registration_ended************
+04/08/2026 04:25:02 PM: INFO: ******* Starting test_002_login **********
+04/08/2026 04:27:30 PM: INFO: ******* Starting test_002_login **********
+04/08/2026 04:28:23 PM: INFO: ******* Starting test_002_login **********
+04/08/2026 04:31:28 PM: INFO: ******* Starting test_002_login **********
+04/08/2026 04:31:31 PM: INFO: ******* End of test_002_login **********
+04/09/2026 03:49:16 PM: INFO: ******* Starting test_002_login **********
+04/09/2026 03:51:15 PM: INFO: ******* Starting test_002_login **********
+04/14/2026 03:27:52 PM: INFO: **** Starting test_003_login_Datadriven *******
+04/14/2026 03:33:18 PM: INFO: **** Starting test_003_login_Datadriven *******
+04/14/2026 03:50:54 PM: INFO: **** Starting test_003_login_Datadriven *******
+04/15/2026 10:54:36 AM: INFO: ******* Starting test_002_login **********
+04/15/2026 10:56:49 AM: INFO: ******* Starting test_002_login **********
+04/15/2026 10:57:59 AM: INFO: ******* Starting test_002_login **********
+04/15/2026 10:58:46 AM: INFO: *******test_account_registration_started************
+04/15/2026 10:58:47 AM: INFO: Launching Application
+04/15/2026 10:58:47 AM: INFO: clicking Application
+04/15/2026 10:58:48 AM: INFO: Entering_mandatory_detaails_application Application
+04/15/2026 10:58:50 AM: INFO: Account Registration is passed
+04/15/2026 10:58:50 AM: INFO: *******test_account_registration_ended************
+04/15/2026 10:59:47 AM: INFO: *******test_account_registration_started************
+04/15/2026 10:59:49 AM: INFO: Launching Application
+04/15/2026 10:59:49 AM: INFO: clicking Application
+04/15/2026 10:59:49 AM: INFO: Entering_mandatory_detaails_application Application
+04/15/2026 10:59:51 AM: INFO: Account Registration is passed
+04/15/2026 10:59:51 AM: INFO: *******test_account_registration_ended************

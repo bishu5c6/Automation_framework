@@ -1,0 +1,126 @@
+Automation Framework:
+----------------------
+
+what is automation framework?
+Framework is used for organization project related files in proper order structure.
+
+
+Objectives of framework/ Need of framework?
+-> Re-useability
+-> Maintainability.
+Above are the main use of frameworks?
+
+Types of frameworks
+-------------------
+1. Pre-defined frameworks/ Ready made
+
+Ex: unittest, pytest, Behave, Robot framework etc:
+    along with framework we can easily create an automation frameowkr
+    We will do some customization like taking screenshots, generating reports etc..,
+
+2. user defined/ customized frameworks
+
+	1. Data driven framework
+	2. keyword driven framework
+	3. Modular framework
+	4. hybrid drivem framework
+Data driven framework will be used in all frameworks without data driven we can't do any f
+framework.
+
+Steps/ Phases before doing automation framework:
+-------------------------------------------------
+1) Feasibility Analysis/ Research
+2) Choose test cases for automation
+3) Design and implement framework
+4) execute 
+5) Maintanance
+
+You need to identify test cases mainly on regression 
+Mainly the first priority you have to give data driven test cases
+and secondly you have to give regression test cases.
+
+	P1 - Data driven test cases/ re-test cases.
+	P2 - Sanity/ Regression test cases.
+	P3 - other test cases
+
+Is 100% automation is successfull or did you complete 100% automation in your project.
+
+There are certain no of test cases that can be done by using manual only
+100 % automation is not possible.
+It only save our time and effort.
+whatever actions we create automation done only
+
+ex: graphs will changed frequently audios, videos, etc
+
+every project that you are going to will have
+1. front end application(users customers)
+2. back end application(admins)
+only admins can use this application
+maintain customer operation info
+total products adding products
+customer roles
+
+technologies:
+-------------
+frontend: html, bootstrap, php
+backend: mysql
+application server: tomcat
+
+XAMP: it will give some predefined servers
+
+
+
+Every application must use logs:
+It will helps at what time we are action we are performing
+Each and every activity we are capturing.
+
+different types of logs:
+-----------------------
+1. Warn log
+2. Debug
+3. info
+4. error
+5. fatal
+
+
+
+Pytest Hooks:
+--------------
+In PyTest, Hooks are special functions that allow you to intervene in the testing lifecycle.
+ They are essentially "entry points" where you can inject custom logic—such as generating reports, 
+capturing screenshots on failure, or setting up global configurations.
+
+Most hooks are defined in a file named conftest.py in your project root.
+
+
+before doing the framework what you should know
+----------------------------------------------
+1) Analysis
+2) Design & implementation.
+3) Execution
+4) Maintenance - git, github, jenkins
+
+
+
+run.bat file
+It was an executable file not an 
+If you working with linux or mac system you have to use .sh file.
+
+open the bat file and execute write the pip files
+opens the file has note pad file and write the documents.
+
+double click on the executable file it will run all the commands in your local environment.
+
+In run.bat file mention the group of text you want to execute
+when you double click on it will execute all the test cases.
+
+pytest -s -v -m .\testcases\ -m "sanity"
+
+Git: It is a version control software.
+
+https://github.com/bishu5c6/Automation_framework.git
+
+
+
+
+
